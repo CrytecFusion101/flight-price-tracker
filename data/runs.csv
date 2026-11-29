@@ -643,3 +643,4 @@ ts,src,status,options,failed
 2026-11-29T12:31:01Z,cron-job,ok,12,
 2026-11-29T13:01:12Z,cron-job,ok,3,
 2026-11-29T13:30:59Z,cron-job,failed,0,
+2026-11-29T13:33:59Z,retry,failed,0,

@@ -1,5 +1,5 @@
 {
-  "fail_count": 1,
+  "fail_count": 2,
   "last": {
     "best_trip": 93890,
     "cheapest_any": 97260,
@@ -79,5 +79,5 @@
     "out_nonstop_fit": 49724,
     "ret_any_fit": 56438
   },
-  "runs": 654
+  "runs": 655
 }
