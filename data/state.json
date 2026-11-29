@@ -60,7 +60,7 @@
   },
   "last_digest": "2026-11-29",
   "last_errors": {},
-  "last_success": "2026-11-29T08:31:02Z",
+  "last_success": "2026-11-29T09:01:13Z",
   "lows": {
     "best_trip": 93130,
     "cheapest_any": 96772,
@@ -76,5 +76,5 @@
     "cheapest_any": 99274,
     "combo_nonstop": 99274
   },
-  "runs": 644
+  "runs": 645
 }
