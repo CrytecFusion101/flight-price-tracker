@@ -9578,3 +9578,6 @@ ts,query,kind,price,airlines,stops,dep,arr,duration_min,nonstop,fits,ideal,bag
 2026-11-29T05:01:13Z,ret-0403-1s,ret,49550,Air India,0,2027-04-03T08:40,2027-04-03T14:15,485,True,False,False,yes
 2026-11-29T05:01:13Z,ret-0403-1s,ret,54685,Scoot + Singapore Airlines,1,2027-04-03T11:20,2027-04-03T20:05,675,False,False,False,no
 2026-11-29T05:01:13Z,ret-0403-1s,ret,56438,Singapore Airlines,1,2027-04-03T12:10,2027-04-03T20:05,625,False,True,True,yes
+2026-11-29T05:30:58Z,ret-0403-1s,ret,49550,Air India,0,2027-04-03T08:40,2027-04-03T14:15,485,True,False,False,yes
+2026-11-29T05:30:58Z,ret-0403-1s,ret,54685,Scoot + Singapore Airlines,1,2027-04-03T11:20,2027-04-03T20:05,675,False,False,False,no
+2026-11-29T05:30:58Z,ret-0403-1s,ret,56438,Singapore Airlines,1,2027-04-03T12:10,2027-04-03T20:05,625,False,True,True,yes
