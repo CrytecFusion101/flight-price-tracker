@@ -4,8 +4,8 @@
     "best_trip": 93890,
     "cheapest_any": 97260,
     "combo_nonstop": 97260,
-    "out_any_fit": 66282,
-    "out_ideal": 69622,
+    "out_any_fit": 47710,
+    "out_ideal": 47710,
     "out_nonstop_fit": 47710,
     "ret_any_fit": 49550,
     "ret_nonstop_fit": 49550,
@@ -28,14 +28,14 @@
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_any_fit": {
-      "desc": "Singapore Airlines 1 stop 28 Mar 21:55->29 Mar 18:50 (bag: yes)",
-      "price": 66282,
-      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAWoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
+      "desc": "Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes)",
+      "price": 47710,
+      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_ideal": {
-      "desc": "Singapore Airlines 1 stop 28 Mar 09:00->29 Mar 00:10 (bag: yes)",
-      "price": 69622,
-      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAWoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
+      "desc": "Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes)",
+      "price": 47710,
+      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_nonstop_fit": {
       "desc": "Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes)",
@@ -60,7 +60,7 @@
   },
   "last_digest": "2026-11-29",
   "last_errors": {},
-  "last_success": "2026-11-29T11:30:58Z",
+  "last_success": "2026-11-29T12:01:13Z",
   "lows": {
     "best_trip": 93130,
     "cheapest_any": 96772,
@@ -73,8 +73,7 @@
     "rt_nonstop_fit": 93130
   },
   "pending_rise": {
-    "cheapest_any": 115832,
-    "out_nonstop_fit": 49724
+    "best_trip": 97260
   },
-  "runs": 650
+  "runs": 651
 }
