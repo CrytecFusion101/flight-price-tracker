@@ -1,5 +1,5 @@
 {
-  "fail_count": 1,
+  "fail_count": 2,
   "last": {
     "best_trip": 93890,
     "cheapest_any": 96815,
@@ -75,5 +75,5 @@
   "pending_rise": {
     "best_trip": 96815
   },
-  "runs": 714
+  "runs": 715
 }
