@@ -6417,3 +6417,12 @@ ts,key,price,desc,src,note
 2026-11-30T15:03:55Z,ret_nonstop_fit,,,retry,no price (search failed)
 2026-11-30T15:03:55Z,ret_any_fit,,,retry,no price (search failed)
 2026-11-30T15:03:55Z,cheapest_any,,,retry,no price (search failed)
+2026-11-30T15:13:01Z,best_trip,,,github-schedule,no price (no matching flight)
+2026-11-30T15:13:01Z,rt_nonstop_fit,,,github-schedule,no price (no matching flight)
+2026-11-30T15:13:01Z,combo_nonstop,,,github-schedule,no price (no matching flight)
+2026-11-30T15:13:01Z,out_nonstop_fit,,,github-schedule,no price (no matching flight)
+2026-11-30T15:13:01Z,out_ideal,,,github-schedule,no price (no matching flight)
+2026-11-30T15:13:01Z,out_any_fit,,,github-schedule,no price (no matching flight)
+2026-11-30T15:13:01Z,ret_nonstop_fit,,,github-schedule,no price (no matching flight)
+2026-11-30T15:13:01Z,ret_any_fit,49105,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),github-schedule,"higher price Rs 55,931 seen, awaiting confirmation"
+2026-11-30T15:13:01Z,cheapest_any,,,github-schedule,no price (no matching flight)
