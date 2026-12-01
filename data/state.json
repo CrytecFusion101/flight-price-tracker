@@ -7,8 +7,8 @@
     "out_any_fit": 47710,
     "out_ideal": 47710,
     "out_nonstop_fit": 47710,
-    "ret_any_fit": 49207,
-    "ret_nonstop_fit": 49207,
+    "ret_any_fit": 49277,
+    "ret_nonstop_fit": 49277,
     "rt_nonstop_fit": 93890
   },
   "last_detail": {
@@ -44,12 +44,12 @@
     },
     "ret_any_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 49207,
+      "price": 49277,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "ret_nonstop_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 49207,
+      "price": 49277,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "rt_nonstop_fit": {
@@ -60,7 +60,7 @@
   },
   "last_digest": "2026-12-01",
   "last_errors": {},
-  "last_success": "2026-12-01T22:31:02Z",
+  "last_success": "2026-12-01T23:01:21Z",
   "lows": {
     "best_trip": 93130,
     "cheapest_any": 96599,
@@ -72,9 +72,6 @@
     "ret_nonstop_fit": 48771,
     "rt_nonstop_fit": 93130
   },
-  "pending_rise": {
-    "ret_any_fit": 49277,
-    "ret_nonstop_fit": 49277
-  },
-  "runs": 781
+  "pending_rise": {},
+  "runs": 782
 }
