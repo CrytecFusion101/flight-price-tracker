@@ -1,0 +1,10 @@
+ts,query,kind,price,airlines,stops,dep,arr,duration_min,nonstop,fits,ideal,bag
+2026-12-01T00:01:23Z,out-0329-1s,out,60132,Malaysia Airlines,1,2027-03-29T13:15,2027-03-30T12:05,1220,False,False,False,yes
+2026-12-01T00:01:23Z,out-0329-1s,out,61130,Malaysia Airlines,1,2027-03-29T23:00,2027-03-30T15:30,840,False,False,False,yes
+2026-12-01T00:01:23Z,out-0329-1s,out,64102,Malaysia Airlines,1,2027-03-29T23:00,2027-03-30T12:05,635,False,False,False,yes
+2026-12-01T00:01:23Z,ret-0403-1s,ret,54879,Scoot + Singapore Airlines,1,2027-04-03T11:20,2027-04-03T20:05,675,False,False,False,no
+2026-12-01T00:01:23Z,ret-0403-1s,ret,56639,Singapore Airlines,1,2027-04-03T12:10,2027-04-03T20:05,625,False,True,True,yes
+2026-12-01T00:01:23Z,ret-0403-1s,ret,61083,Scoot + Singapore Airlines,1,2027-04-03T20:15,2027-04-04T05:40,715,False,True,True,no
+2026-12-01T00:01:23Z,rt-0329-0403-0s,rt,95632,Air India,0,2027-03-29T20:45,2027-03-30T07:20,485,True,False,False,yes
+2026-12-01T00:01:23Z,rt-0329-0403-0s,rt,97134,Air India,0,2027-03-29T03:15,2027-03-29T13:50,485,True,True,False,yes
+2026-12-01T00:01:23Z,rt-0329-0403-0s,rt,99374,IndiGo,0,2027-03-29T07:55,2027-03-29T18:10,465,True,True,False,likely
