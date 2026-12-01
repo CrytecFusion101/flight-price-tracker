@@ -6912,3 +6912,12 @@ ts,key,price,desc,src,note
 2026-12-01T17:01:19Z,ret_nonstop_fit,49222,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,
 2026-12-01T17:01:19Z,ret_any_fit,49222,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,
 2026-12-01T17:01:19Z,cheapest_any,97050,OUT Air India non-stop 28 Mar 02:55->28 Mar 13:30 (bag: yes) | RET Air India non-stop 03 Apr 08:40->03 Apr 14:15 (bag: yes),cron-job,"higher price Rs 98,886 seen, awaiting confirmation"
+2026-12-01T17:31:01Z,best_trip,94130,"Round trip, OUT Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes) (return = Google's cheapest pairing)",cron-job,
+2026-12-01T17:31:01Z,rt_nonstop_fit,94130,"Round trip, OUT Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes) (return = Google's cheapest pairing)",cron-job,
+2026-12-01T17:31:01Z,combo_nonstop,,,cron-job,no price (no matching flight)
+2026-12-01T17:31:01Z,out_nonstop_fit,47828,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),cron-job,
+2026-12-01T17:31:01Z,out_ideal,47828,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),cron-job,
+2026-12-01T17:31:01Z,out_any_fit,47828,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),cron-job,
+2026-12-01T17:31:01Z,ret_nonstop_fit,,,cron-job,no price (no matching flight)
+2026-12-01T17:31:01Z,ret_any_fit,49222,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,"higher price Rs 56,069 seen, awaiting confirmation"
+2026-12-01T17:31:01Z,cheapest_any,102159,OUT Air India non-stop 28 Mar 02:55->28 Mar 13:30 (bag: yes) | RET Scoot + Singapore Airlines 1 stop 03 Apr 11:20->03 Apr 20:05 (bag: no),cron-job,
