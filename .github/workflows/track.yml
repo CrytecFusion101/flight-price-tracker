@@ -29,7 +29,7 @@ concurrency:
 jobs:
   track:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       # Check out the LATEST main (not the SHA at trigger time): a run that waited in the
       # concurrency queue must build on the data the previous run just committed.

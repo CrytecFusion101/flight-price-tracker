@@ -145,10 +145,54 @@ def _default_fetch(q):
     html = res.text
     if "ds:1" not in html:
         raise BlockedPage(f"no results payload ({_page_hint(html)})")
-    result = parse(html)
+    try:
+        result = parse(html)
+    except Exception as e:
+        raise EmptyResult(f"google error payload: {type(e).__name__}: {e}") from e
     if not result:
         raise EmptyResult(f"empty results ({_page_hint(html)})")
     return result
+
+
+# After the first pass, searches that failed or came back empty get up to two more passes
+# (after a pause) instead of waiting 30 min for the next scheduled run.
+RETRY_PAUSES = (45, 90)
+
+
+def _search_one(spec: QuerySpec, cfg: Config, fetch_fn, sleep, attempts: int) -> tuple[list[Option] | None, str]:
+    """Run one query. Returns (options, "") on success or (None, reason) on failure.
+
+    Empty results and Google's error payload (FlightsNotFound) are FAILURES, not "no flights":
+    every query on this route normally has results, so an empty answer is transient and
+    treating it as real would silently hide prices.
+    """
+    q = to_query(spec, cfg)
+    url = q.url()
+    raw, last = None, None
+    for attempt in range(1, attempts + 1):
+        try:
+            raw = list(fetch_fn(q))
+            if raw:
+                break
+            last, raw = EmptyResult("empty results"), None
+        except Exception as e:  # noqa: BLE001 - any provider failure is retryable
+            last = e
+        log.warning("%s attempt %d failed: %s", spec.id, attempt, last)
+        if attempt < attempts:
+            sleep(5 * attempt**2)
+    if raw is None:
+        return None, f"{type(last).__name__}: {last}"[:300]
+    good, bad = [], []
+    for r in raw:
+        try:
+            good.append(to_option(r, spec, cfg, url))
+        except (ValueError, AttributeError, TypeError) as e:
+            bad.append(str(e))
+    if not good:
+        return None, f"all {len(raw)} results invalid: {bad[:3]}"
+    if bad:
+        log.info("%s: dropped %d invalid results: %s", spec.id, len(bad), bad[:3])
+    return good, ""
 
 
 def fetch_all(
@@ -157,44 +201,29 @@ def fetch_all(
     fetch_fn: Callable | None = None,
     sleep: Callable[[float], None] = time.sleep,
 ) -> tuple[list[Option], dict[str, str]]:
-    """Run every query. Returns (options, errors-by-query-id). Never raises."""
+    """Run every query, re-trying failures in extra passes. Returns (options, errors-by-query-id)."""
     fetch_fn = fetch_fn or _default_fetch
-    options: list[Option] = []
+    done: dict[str, list[Option]] = {}
     errors: dict[str, str] = {}
-    for i, spec in enumerate(specs):
-        if i:
-            sleep(random.uniform(1.5, 4.0))  # be polite, avoid rate limits
-        q = to_query(spec, cfg)
-        url = q.url()
-        raw, last = None, None
-        for attempt in range(1, ATTEMPTS + 1):
-            try:
-                raw = list(fetch_fn(q))
-                break
-            except Exception as e:  # noqa: BLE001 - any provider failure is retryable
-                if type(e).__name__ == "FlightsNotFound":
-                    raw = []
-                    break
-                last = e
-                log.warning("%s attempt %d failed: %s", spec.id, attempt, e)
-                if attempt < ATTEMPTS:
-                    sleep(5 * attempt**2)
-        # Note: a query that stays empty after retries is an ERROR, not "no flights":
-        # every query on this route normally has results, and treating empty as real
-        # would make prices look higher than they are.
-        if raw is None:
-            errors[spec.id] = f"{type(last).__name__}: {last}"[:300]
-            continue
-        good, bad = [], []
-        for r in raw:
-            try:
-                good.append(to_option(r, spec, cfg, url))
-            except (ValueError, AttributeError, TypeError) as e:
-                bad.append(str(e))
-        if raw and not good:
-            errors[spec.id] = f"all {len(raw)} results invalid: {bad[:3]}"
-        elif bad:
-            log.info("%s: dropped %d invalid results: %s", spec.id, len(bad), bad[:3])
-        log.info("%s: %d options", spec.id, len(good))
-        options += good
+    todo = list(specs)
+    for pass_no in range(1 + len(RETRY_PAUSES)):
+        if pass_no:
+            log.warning("pass %d: re-trying %d failed searches after %ds", pass_no + 1, len(todo), RETRY_PAUSES[pass_no - 1])
+            sleep(RETRY_PAUSES[pass_no - 1])
+        still_failing = []
+        for i, spec in enumerate(todo):
+            if i:
+                sleep(random.uniform(1.5, 4.0))  # be polite, avoid rate limits
+            good, err = _search_one(spec, cfg, fetch_fn, sleep, ATTEMPTS if pass_no == 0 else 1)
+            if good is None:
+                errors[spec.id] = err
+                still_failing.append(spec)
+            else:
+                errors.pop(spec.id, None)
+                done[spec.id] = good
+                log.info("%s: %d options%s", spec.id, len(good), f" (pass {pass_no + 1})" if pass_no else "")
+        todo = still_failing
+        if not todo:
+            break
+    options = [o for spec in specs for o in done.get(spec.id, [])]
     return options, errors

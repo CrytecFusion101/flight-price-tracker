@@ -12,7 +12,7 @@ from fast_flights.model import Airport, CarbonEmission, Flights, SimpleDatetime,
 from flight_tracker import analyze, baggage, store
 from flight_tracker import config as config_mod
 from flight_tracker import main as main_mod
-from flight_tracker.fetch import build_specs, fetch_all, to_option
+from flight_tracker.fetch import RETRY_PAUSES, build_specs, fetch_all, to_option
 
 CFG = config_mod.load()
 NOW = datetime(2026, 11, 20, 6, 0, tzinfo=UTC)
@@ -52,7 +52,9 @@ def fake_fetch(prices=None, fail_ids=()):
                     raise ConnectionError("blocked")
                 base = {"out": AI_OUT, "ret": AI_RET, "rt": AI_RT}[spec.kind]
                 if spec.kind in ("out", "rt") and spec.legs[0][0] != "2027-03-28":
-                    return []
+                    # 29 Mar departures: valid flights that land on the 30th, so they don't "fit".
+                    seg29 = seg("DEL", "DPS", "2027-03-29 20:45", "2027-03-30 07:20")
+                    return [flight(prices.get(spec.kind, 97608 if spec.kind == "rt" else 55046), "Air India", seg29)]
                 f = Flights(base.type, prices.get(spec.kind, base.price), base.airlines, base.flights, base.carbon)
                 return [f]
         raise AssertionError("unknown query")
@@ -116,7 +118,7 @@ def test_fetch_all_retries_then_records_error():
         raise ConnectionError("nope")
 
     opts, errors = fetch_all(build_specs(CFG)[:1], CFG, fetch_fn=boom, sleep=lambda s: None)
-    assert opts == [] and len(errors) == 1 and len(calls) == 3
+    assert opts == [] and len(errors) == 1 and len(calls) == 3 + len(RETRY_PAUSES)  # 3 tries, then 1 per extra pass
 
 
 # ---------- baggage ----------
@@ -312,3 +314,35 @@ def test_main_passes_track_source(monkeypatch):
     monkeypatch.setattr(main_mod.store, "load_state", dict)
     monkeypatch.setattr(main_mod, "run", lambda cfg, state, now, **kw: seen.update(kw) or 0)
     assert main_mod.main([]) == 0 and seen["source"] == "cron-job"
+
+
+def test_google_error_payload_is_retried_not_treated_as_no_flights():
+    from fast_flights import FlightsNotFound
+
+    calls = []
+
+    def errpayload(q):
+        calls.append(1)
+        if len(calls) < 3:
+            raise FlightsNotFound("no flights found; received error")
+        return [AI_OUT]
+
+    spec = [s for s in build_specs(CFG) if s.id == "out-0328-0s"]
+    opts, errors = fetch_all(spec, CFG, fetch_fn=errpayload, sleep=lambda s: None)
+    assert len(opts) == 1 and not errors and len(calls) == 3
+
+
+def test_failed_search_is_retried_in_a_later_pass():
+    state = {"n": 0}
+
+    def flaky_first_pass(q):
+        state["n"] += 1
+        return [] if state["n"] <= len(build_specs(CFG)) else fake_fetch()(q)
+
+    opts, errors = fetch_all(build_specs(CFG), CFG, fetch_fn=flaky_first_pass, sleep=lambda s: None)
+    assert not errors and {o.query for o in opts} == {s.id for s in build_specs(CFG)}
+
+
+def test_empty_answer_is_a_failure_not_no_flights():
+    opts, errors = fetch_all(build_specs(CFG)[:1], CFG, fetch_fn=lambda q: [], sleep=lambda s: None)
+    assert opts == [] and "EmptyResult" in next(iter(errors.values()))

@@ -82,15 +82,33 @@ let D, chart, rangeDays = 0, active = [...DEFAULT_SERIES];
 const LIVE = "https://raw.githubusercontent.com/CrytecFusion101/flight-price-tracker/main/docs/data.json";
 const getJson = u => fetch(u, {cache: "no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 const isLocal = ["localhost", "127.0.0.1"].includes(location.hostname);
-(isLocal ? getJson("data.json") : getJson(LIVE).catch(() => getJson("data.json")))
-  .then(d => { D = d; render(); })
-  .catch(e => { document.getElementById("sub").textContent = "No data yet (" + e.message + "). The tracker hasn't published a run."; });
+const bust = u => u + (u.includes("?") ? "&" : "?") + "t=" + Date.now();  // skip CDN/browser caches
+function load() {
+  return (isLocal ? getJson(bust("data.json")) : getJson(bust(LIVE)).catch(() => getJson(bust("data.json"))))
+    .then(d => { D = d; render(); })
+    .catch(e => {
+      if (D) { document.getElementById("sub").textContent += " · ⚠ couldn't refresh (" + e.message + ")"; return; }
+      document.getElementById("sub").textContent = "No data yet (" + e.message + "). The tracker hasn't published a run.";
+    });
+}
+load();
+// A tab left open (esp. on a phone) must not go stale: refresh every 5 min and whenever it's shown again.
+setInterval(load, 5 * 60e3);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") load(); });
+addEventListener("pageshow", e => { if (e.persisted) load(); });
 
 // Where each check came from. Older rows (before labelling) have no source.
 const SRC = {"cron-job": "cron-job.org", "github-schedule": "GitHub schedule", "retry": "auto-retry",
   "manual": "manual", "local": "local PC", "": "unlabelled"};
 const srcName = s => SRC[s ?? ""] || s;
 const STATUS = {ok: "✓ all searches ok", partial: "◐ some searches failed", failed: "✕ no prices"};
+
+// When the latest check couldn't price a series, say so and show the last real price with its age.
+function lastKnown(key) {
+  const p = [...(D.history[key] || [])].reverse().find(x => x[1] != null);
+  const why = D.status === "failed" ? "The latest check couldn't search any prices" : "The latest check didn't find this price";
+  return p ? `${why}.<br>Last price seen: ${inr(p[1])} at ${fmtT(Date.parse(p[0]))}` : why + ".";
+}
 
 function changeOver(key, hours) {
   const h = (D.history[key] || []).filter(p => p[1] != null); if (!h.length) return null;
@@ -105,13 +123,14 @@ function render() {
   const via = D.source ? ` via ${srcName(D.source)}` : "";
   const st = D.status && D.status !== "ok" ? ` (${STATUS[D.status] || D.status})` : "";
   document.getElementById("sub").textContent =
-    `${t.adults} adults · economy · out ${t.outbound_dates.join(" / ")} (land 29 Mar) · back ${t.return_date} · last check ${fmtT(Date.parse(D.generated))}${via}${st}`;
+    `${t.adults} adults · economy · out ${t.outbound_dates.join(" / ")} (land 29 Mar) · back ${t.return_date} · last check ${fmtT(Date.parse(D.generated))}${via}${st}` +
+    (Date.now() - Date.parse(D.generated) > 100 * 60e3 ? " · ⚠ no new check for over 100 min — the tracker may be down" : "");
   const tile = (k, v, d) => `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${d}</div></div>`;
   const best = D.current.best_trip, ch = changeOver("best_trip", 24), low = D.lows.best_trip;
   const chTxt = ch == null ? "" : ch === 0 ? "no change in 24h" :
     `<span class="${ch < 0 ? "down" : "up"}">${ch < 0 ? "▼" : "▲"} ${inr(Math.abs(ch))}</span> vs 24h ago`;
   document.getElementById("tiles").innerHTML =
-    tile("Best trip now (2 pax, round trip)", inr(best && best.price), chTxt || "&nbsp;") +
+    tile("Best trip now (2 pax, round trip)", inr(best && best.price), best ? (chTxt || "&nbsp;") : lastKnown("best_trip")) +
     tile("All-time low (tracked)", inr(low), best && low ? (best.price - low === 0 ? "at the low right now" : inr(best.price - low) + " above low") : "&nbsp;") +
     tile("Target", t.target_price ? inr(t.target_price) : "off", best && t.target_price ? (best.price <= t.target_price ? '<span class="down">✓ at or below target</span>' : inr(best.price - t.target_price) + " to go") : "&nbsp;") +
     tile("Best option", best ? `<span style="font-size:14px;font-weight:500;line-height:1.3;display:block">${esc(best.desc)}</span>` : "—",
