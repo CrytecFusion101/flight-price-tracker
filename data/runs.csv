@@ -808,3 +808,4 @@ ts,src,status,options,failed
 2026-12-02T13:31:07Z,cron-job,ok,33,
 2026-12-02T14:01:24Z,cron-job,partial,27,out-0328-0s rt-0328-0403-0s
 2026-12-02T14:07:06Z,retry,ok,33,
+2026-12-02T14:31:08Z,cron-job,partial,30,out-0329-0s
