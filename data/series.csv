@@ -7200,3 +7200,12 @@ ts,key,price,desc,src,note
 2026-12-02T07:36:29Z,ret_nonstop_fit,,,retry,no price (search failed)
 2026-12-02T07:36:29Z,ret_any_fit,,,retry,no price (search failed)
 2026-12-02T07:36:29Z,cheapest_any,,,retry,no price (search failed)
+2026-12-02T08:01:16Z,best_trip,,,cron-job,no price (search failed)
+2026-12-02T08:01:16Z,rt_nonstop_fit,93890,"Round trip, OUT Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes) (return = Google's cheapest pairing)",cron-job,
+2026-12-02T08:01:16Z,combo_nonstop,,,cron-job,no price (search failed)
+2026-12-02T08:01:16Z,out_nonstop_fit,47710,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),cron-job,
+2026-12-02T08:01:16Z,out_ideal,47710,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),cron-job,
+2026-12-02T08:01:16Z,out_any_fit,47710,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),cron-job,
+2026-12-02T08:01:16Z,ret_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-02T08:01:16Z,ret_any_fit,,,cron-job,no price (search failed)
+2026-12-02T08:01:16Z,cheapest_any,,,cron-job,no price (search failed)
