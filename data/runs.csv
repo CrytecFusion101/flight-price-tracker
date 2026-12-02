@@ -806,3 +806,4 @@ ts,src,status,options,failed
 2026-12-02T12:31:03Z,cron-job,ok,33,
 2026-12-02T13:01:20Z,cron-job,ok,33,
 2026-12-02T13:31:07Z,cron-job,ok,33,
+2026-12-02T14:01:24Z,cron-job,partial,27,out-0328-0s rt-0328-0403-0s
