@@ -3,10 +3,10 @@
   "last": {
     "best_trip": 92830,
     "cheapest_any": 94070,
-    "combo_nonstop": 97112,
-    "out_any_fit": 45670,
+    "combo_nonstop": 96839,
+    "out_any_fit": 45390,
     "out_ideal": 45670,
-    "out_nonstop_fit": 45670,
+    "out_nonstop_fit": 45390,
     "ret_any_fit": 51442,
     "ret_nonstop_fit": 51442,
     "rt_nonstop_fit": 92830
@@ -23,14 +23,14 @@
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "combo_nonstop": {
-      "desc": "OUT Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes) | RET Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 97112,
-      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
+      "desc": "OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) | RET Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
+      "price": 96839,
+      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjkoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_any_fit": {
-      "desc": "Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes)",
-      "price": 45670,
-      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
+      "desc": "IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely)",
+      "price": 45390,
+      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjkoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_ideal": {
       "desc": "Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes)",
@@ -38,9 +38,9 @@
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_nonstop_fit": {
-      "desc": "Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes)",
-      "price": 45670,
-      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
+      "desc": "IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely)",
+      "price": 45390,
+      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjkoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "ret_any_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
@@ -60,18 +60,22 @@
   },
   "last_digest": "2026-12-03",
   "last_errors": {},
-  "last_success": "2026-12-03T19:01:20Z",
+  "last_success": "2026-12-03T19:31:03Z",
   "lows": {
     "best_trip": 92830,
     "cheapest_any": 92001,
     "combo_nonstop": 95049,
-    "out_any_fit": 45670,
+    "out_any_fit": 45390,
     "out_ideal": 45670,
-    "out_nonstop_fit": 45670,
+    "out_nonstop_fit": 45390,
     "ret_any_fit": 48771,
     "ret_nonstop_fit": 48771,
     "rt_nonstop_fit": 92830
   },
-  "pending_rise": {},
-  "runs": 890
+  "pending_rise": {
+    "cheapest_any": 94077,
+    "ret_any_fit": 51449,
+    "ret_nonstop_fit": 51449
+  },
+  "runs": 891
 }
