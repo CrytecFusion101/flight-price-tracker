@@ -5,7 +5,7 @@
     "cheapest_any": 92022,
     "combo_nonstop": 95064,
     "out_any_fit": 45670,
-    "out_ideal": 47676,
+    "out_ideal": 45670,
     "out_nonstop_fit": 45670,
     "ret_any_fit": 49394,
     "ret_nonstop_fit": 49394,
@@ -28,19 +28,19 @@
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjkoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_any_fit": {
-      "desc": "Air India non-stop 29 Mar 03:15->29 Mar 13:50 (bag: yes)",
+      "desc": "Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes)",
       "price": 45670,
-      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjkoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
+      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_ideal": {
       "desc": "Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes)",
-      "price": 47676,
+      "price": 45670,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_nonstop_fit": {
-      "desc": "Air India non-stop 29 Mar 03:15->29 Mar 13:50 (bag: yes)",
+      "desc": "Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes)",
       "price": 45670,
-      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjkoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
+      "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "ret_any_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
@@ -60,18 +60,23 @@
   },
   "last_digest": "2026-12-03",
   "last_errors": {},
-  "last_success": "2026-12-03T15:01:22Z",
+  "last_success": "2026-12-03T15:31:04Z",
   "lows": {
     "best_trip": 93130,
     "cheapest_any": 92001,
     "combo_nonstop": 95049,
     "out_any_fit": 45670,
-    "out_ideal": 45816,
+    "out_ideal": 45670,
     "out_nonstop_fit": 45670,
     "ret_any_fit": 48771,
     "ret_nonstop_fit": 48771,
     "rt_nonstop_fit": 93130
   },
-  "pending_rise": {},
-  "runs": 882
+  "pending_rise": {
+    "cheapest_any": 92036,
+    "combo_nonstop": 95078,
+    "ret_any_fit": 49408,
+    "ret_nonstop_fit": 49408
+  },
+  "runs": 883
 }
