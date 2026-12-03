@@ -60,7 +60,7 @@
   },
   "last_digest": "2026-12-02",
   "last_errors": {},
-  "last_success": "2026-12-03T00:14:34Z",
+  "last_success": "2026-12-03T00:31:02Z",
   "lows": {
     "best_trip": 93130,
     "cheapest_any": 96599,
@@ -72,6 +72,11 @@
     "ret_nonstop_fit": 48771,
     "rt_nonstop_fit": 93130
   },
-  "pending_rise": {},
-  "runs": 842
+  "pending_rise": {
+    "cheapest_any": 97087,
+    "combo_nonstop": 97087,
+    "ret_any_fit": 49411,
+    "ret_nonstop_fit": 49411
+  },
+  "runs": 843
 }
