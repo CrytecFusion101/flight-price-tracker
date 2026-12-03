@@ -1,7 +1,7 @@
 {
   "fail_count": 0,
   "last": {
-    "best_trip": 93826,
+    "best_trip": 92830,
     "cheapest_any": 94107,
     "combo_nonstop": 97149,
     "out_any_fit": 45670,
@@ -9,12 +9,12 @@
     "out_nonstop_fit": 45670,
     "ret_any_fit": 51479,
     "ret_nonstop_fit": 51479,
-    "rt_nonstop_fit": 93826
+    "rt_nonstop_fit": 92830
   },
   "last_detail": {
     "best_trip": {
       "desc": "Round trip, OUT Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes) (return = Google's cheapest pairing)",
-      "price": 93826,
+      "price": 92830,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTGhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEB&hl=en&curr=INR"
     },
     "cheapest_any": {
@@ -54,15 +54,15 @@
     },
     "rt_nonstop_fit": {
       "desc": "Round trip, OUT Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes) (return = Google's cheapest pairing)",
-      "price": 93826,
+      "price": 92830,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTGhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEB&hl=en&curr=INR"
     }
   },
   "last_digest": "2026-12-03",
   "last_errors": {},
-  "last_success": "2026-12-03T17:01:25Z",
+  "last_success": "2026-12-03T17:31:04Z",
   "lows": {
-    "best_trip": 93130,
+    "best_trip": 92830,
     "cheapest_any": 92001,
     "combo_nonstop": 95049,
     "out_any_fit": 45670,
@@ -70,8 +70,13 @@
     "out_nonstop_fit": 45670,
     "ret_any_fit": 48771,
     "ret_nonstop_fit": 48771,
-    "rt_nonstop_fit": 93130
+    "rt_nonstop_fit": 92830
   },
-  "pending_rise": {},
-  "runs": 886
+  "pending_rise": {
+    "cheapest_any": 94122,
+    "combo_nonstop": 97164,
+    "ret_any_fit": 51494,
+    "ret_nonstop_fit": 51494
+  },
+  "runs": 887
 }
