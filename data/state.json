@@ -2,13 +2,13 @@
   "fail_count": 0,
   "last": {
     "best_trip": 93826,
-    "cheapest_any": 97045,
-    "combo_nonstop": 97045,
+    "cheapest_any": 97037,
+    "combo_nonstop": 97037,
     "out_any_fit": 47676,
     "out_ideal": 47676,
     "out_nonstop_fit": 47676,
-    "ret_any_fit": 49369,
-    "ret_nonstop_fit": 49369,
+    "ret_any_fit": 49361,
+    "ret_nonstop_fit": 49361,
     "rt_nonstop_fit": 93826
   },
   "last_detail": {
@@ -19,12 +19,12 @@
     },
     "cheapest_any": {
       "desc": "OUT Air India non-stop 28 Mar 02:55->28 Mar 13:30 (bag: yes) | RET Air India non-stop 03 Apr 08:40->03 Apr 14:15 (bag: yes)",
-      "price": 97045,
+      "price": 97037,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "combo_nonstop": {
       "desc": "OUT Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes) | RET Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 97045,
+      "price": 97037,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_any_fit": {
@@ -44,12 +44,12 @@
     },
     "ret_any_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 49369,
+      "price": 49361,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "ret_nonstop_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 49369,
+      "price": 49361,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "rt_nonstop_fit": {
@@ -60,7 +60,7 @@
   },
   "last_digest": "2026-12-03",
   "last_errors": {},
-  "last_success": "2026-12-03T03:01:19Z",
+  "last_success": "2026-12-03T03:31:01Z",
   "lows": {
     "best_trip": 93130,
     "cheapest_any": 96599,
@@ -73,5 +73,5 @@
     "rt_nonstop_fit": 93130
   },
   "pending_rise": {},
-  "runs": 849
+  "runs": 850
 }
