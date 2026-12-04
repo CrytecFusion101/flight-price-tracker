@@ -927,3 +927,4 @@ ts,src,status,options,failed
 2026-12-04T13:35:40Z,github-schedule,ok,34,
 2026-12-04T14:01:17Z,cron-job,ok,34,
 2026-12-04T14:31:09Z,cron-job,partial,31,out-0329-0s
+2026-12-04T14:36:00Z,retry,partial,31,rt-0328-0403-0s
