@@ -8298,3 +8298,12 @@ ts,key,price,desc,src,note
 2026-12-04T09:37:41Z,ret_nonstop_fit,,,retry,no price (search failed)
 2026-12-04T09:37:41Z,ret_any_fit,,,retry,no price (search failed)
 2026-12-04T09:37:41Z,cheapest_any,,,retry,no price (search failed)
+2026-12-04T10:01:20Z,best_trip,,,cron-job,no price (search failed)
+2026-12-04T10:01:20Z,rt_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-04T10:01:20Z,combo_nonstop,,,cron-job,no price (search failed)
+2026-12-04T10:01:20Z,out_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-04T10:01:20Z,out_ideal,,,cron-job,no price (search failed)
+2026-12-04T10:01:20Z,out_any_fit,,,cron-job,no price (search failed)
+2026-12-04T10:01:20Z,ret_nonstop_fit,51430,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,"higher price Rs 51,465 seen, awaiting confirmation"
+2026-12-04T10:01:20Z,ret_any_fit,51430,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,"higher price Rs 51,465 seen, awaiting confirmation"
+2026-12-04T10:01:20Z,cheapest_any,,,cron-job,no price (search failed)
