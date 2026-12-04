@@ -2,13 +2,13 @@
   "fail_count": 0,
   "last": {
     "best_trip": 92830,
-    "cheapest_any": 94062,
-    "combo_nonstop": 96824,
+    "cheapest_any": 94136,
+    "combo_nonstop": 96898,
     "out_any_fit": 45390,
     "out_ideal": 45812,
     "out_nonstop_fit": 45390,
-    "ret_any_fit": 51434,
-    "ret_nonstop_fit": 51434,
+    "ret_any_fit": 51508,
+    "ret_nonstop_fit": 51508,
     "rt_nonstop_fit": 92830
   },
   "last_detail": {
@@ -19,12 +19,12 @@
     },
     "cheapest_any": {
       "desc": "OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET Air India non-stop 03 Apr 08:40->03 Apr 14:15 (bag: yes)",
-      "price": 94062,
+      "price": 94136,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "combo_nonstop": {
       "desc": "OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) | RET Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 96824,
+      "price": 96898,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjkoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_any_fit": {
@@ -44,12 +44,12 @@
     },
     "ret_any_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 51434,
+      "price": 51508,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "ret_nonstop_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 51434,
+      "price": 51508,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "rt_nonstop_fit": {
@@ -60,7 +60,7 @@
   },
   "last_digest": "2026-12-04",
   "last_errors": {},
-  "last_success": "2026-12-04T04:30:59Z",
+  "last_success": "2026-12-04T05:01:15Z",
   "lows": {
     "best_trip": 92830,
     "cheapest_any": 92001,
@@ -73,10 +73,8 @@
     "rt_nonstop_fit": 92830
   },
   "pending_rise": {
-    "cheapest_any": 94136,
-    "combo_nonstop": 96898,
-    "ret_any_fit": 51508,
-    "ret_nonstop_fit": 51508
+    "best_trip": 93106,
+    "rt_nonstop_fit": 93106
   },
-  "runs": 911
+  "runs": 912
 }
