@@ -8856,3 +8856,12 @@ ts,key,price,desc,src,note
 2026-12-05T09:01:21Z,ret_nonstop_fit,,,cron-job,no price (search failed)
 2026-12-05T09:01:21Z,ret_any_fit,,,cron-job,no price (search failed)
 2026-12-05T09:01:21Z,cheapest_any,,,cron-job,no price (search failed)
+2026-12-05T09:06:45Z,best_trip,,,retry,no price (search failed)
+2026-12-05T09:06:45Z,rt_nonstop_fit,82306,"Round trip, OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) (return = Google's cheapest pairing)",retry,
+2026-12-05T09:06:45Z,combo_nonstop,,,retry,no price (search failed)
+2026-12-05T09:06:45Z,out_nonstop_fit,42104,IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely),retry,
+2026-12-05T09:06:45Z,out_ideal,45870,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),retry,
+2026-12-05T09:06:45Z,out_any_fit,42104,IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely),retry,
+2026-12-05T09:06:45Z,ret_nonstop_fit,,,retry,no price (search failed)
+2026-12-05T09:06:45Z,ret_any_fit,,,retry,no price (search failed)
+2026-12-05T09:06:45Z,cheapest_any,,,retry,no price (search failed)
