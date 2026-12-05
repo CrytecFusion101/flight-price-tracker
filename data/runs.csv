@@ -990,3 +990,4 @@ ts,src,status,options,failed
 2026-12-05T13:01:16Z,cron-job,ok,34,
 2026-12-05T13:30:58Z,cron-job,ok,34,
 2026-12-05T14:01:13Z,cron-job,partial,28,out-0328-0s rt-0329-0403-0s
+2026-12-05T14:07:15Z,retry,partial,28,out-0328-0s out-0329-0s
