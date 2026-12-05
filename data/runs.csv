@@ -965,3 +965,4 @@ ts,src,status,options,failed
 2026-12-05T05:04:43Z,retry,ok,34,
 2026-12-05T05:30:59Z,cron-job,ok,34,
 2026-12-05T06:01:15Z,cron-job,ok,34,
+2026-12-05T06:31:00Z,cron-job,failed,0,out-0328-0s out-0328-1s out-0329-0s out-0329-1s ret-0403-0s ret-0403-1s rt-0328-0403-0s rt-0329-0403-0s
