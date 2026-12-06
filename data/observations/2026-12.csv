@@ -6437,3 +6437,6 @@ ts,query,kind,price,airlines,stops,dep,arr,duration_min,nonstop,fits,ideal,bag
 2026-12-06T10:10:22Z,out-0329-1s,out,54406,Vietjet,1,2027-03-29T00:05,2027-03-29T13:05,630,False,True,False,no
 2026-12-06T10:10:22Z,out-0329-1s,out,61138,Malaysia Airlines,1,2027-03-29T23:00,2027-03-30T15:30,840,False,False,False,yes
 2026-12-06T10:10:22Z,out-0329-1s,out,66310,Singapore Airlines,1,2027-03-29T21:55,2027-03-30T11:00,635,False,False,False,yes
+2026-12-06T10:16:41Z,out-0329-1s,out,54406,Vietjet,1,2027-03-29T00:05,2027-03-29T13:05,630,False,True,False,no
+2026-12-06T10:16:41Z,out-0329-1s,out,61138,Malaysia Airlines,1,2027-03-29T23:00,2027-03-30T15:30,840,False,False,False,yes
+2026-12-06T10:16:41Z,out-0329-1s,out,66310,Singapore Airlines,1,2027-03-29T21:55,2027-03-30T11:00,635,False,False,False,yes
