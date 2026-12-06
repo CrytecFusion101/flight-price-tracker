@@ -9315,3 +9315,12 @@ ts,key,price,desc,src,note
 2026-12-06T05:30:58Z,ret_nonstop_fit,51558,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,
 2026-12-06T05:30:58Z,ret_any_fit,51558,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,
 2026-12-06T05:30:58Z,cheapest_any,93662,OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET Air India non-stop 03 Apr 08:40->03 Apr 14:15 (bag: yes),cron-job,
+2026-12-06T06:01:07Z,best_trip,,,cron-job,no price (search failed)
+2026-12-06T06:01:07Z,rt_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-06T06:01:07Z,combo_nonstop,93662,OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) | RET Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,
+2026-12-06T06:01:07Z,out_nonstop_fit,42104,IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely),cron-job,
+2026-12-06T06:01:07Z,out_ideal,45870,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),cron-job,
+2026-12-06T06:01:07Z,out_any_fit,42104,IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely),cron-job,
+2026-12-06T06:01:07Z,ret_nonstop_fit,51558,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,
+2026-12-06T06:01:07Z,ret_any_fit,51558,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,
+2026-12-06T06:01:07Z,cheapest_any,93662,OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET Air India non-stop 03 Apr 08:40->03 Apr 14:15 (bag: yes),cron-job,
