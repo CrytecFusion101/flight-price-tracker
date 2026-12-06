@@ -59,10 +59,8 @@
     }
   },
   "last_digest": "2026-12-06",
-  "last_errors": {
-    "rt-0328-0403-0s": "BlockedPage: no results payload (title='Verifying...' len=83457)"
-  },
-  "last_success": "2026-12-06T06:01:07Z",
+  "last_errors": {},
+  "last_success": "2026-12-06T06:04:29Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -75,5 +73,5 @@
     "rt_nonstop_fit": 82306
   },
   "pending_rise": {},
-  "runs": 1038
+  "runs": 1039
 }
