@@ -1,5 +1,5 @@
 {
-  "fail_count": 0,
+  "fail_count": 1,
   "last": {
     "best_trip": 82306,
     "cheapest_any": 93662,
@@ -60,13 +60,14 @@
   },
   "last_digest": "2026-12-06",
   "last_errors": {
-    "out-0328-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
+    "out-0328-0s": "BlockedPage: no results payload (title='Verifying...' len=83252)",
     "out-0328-1s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
     "out-0329-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
+    "out-0329-1s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
     "ret-0403-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
     "ret-0403-1s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
     "rt-0328-0403-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
-    "rt-0329-0403-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
+    "rt-0329-0403-0s": "BlockedPage: no results payload (title='Verifying...' len=83066)"
   },
   "last_success": "2026-12-06T10:16:41Z",
   "lows": {
@@ -81,5 +82,5 @@
     "rt_nonstop_fit": 82306
   },
   "pending_rise": {},
-  "runs": 1052
+  "runs": 1053
 }
