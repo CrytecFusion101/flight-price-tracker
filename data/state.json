@@ -7,8 +7,8 @@
     "out_any_fit": 43364,
     "out_ideal": 45870,
     "out_nonstop_fit": 43364,
-    "ret_any_fit": 51472,
-    "ret_nonstop_fit": 51472,
+    "ret_any_fit": 51480,
+    "ret_nonstop_fit": 51480,
     "rt_nonstop_fit": 83566
   },
   "last_detail": {
@@ -44,12 +44,12 @@
     },
     "ret_any_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 51472,
+      "price": 51480,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "ret_nonstop_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 51472,
+      "price": 51480,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "rt_nonstop_fit": {
@@ -59,8 +59,13 @@
     }
   },
   "last_digest": "2026-12-07",
-  "last_errors": {},
-  "last_success": "2026-12-07T09:31:05Z",
+  "last_errors": {
+    "out-0328-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
+    "out-0328-1s": "EmptyResult: google error payload: IndexError: list index out of range",
+    "out-0329-1s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
+    "rt-0328-0403-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
+  },
+  "last_success": "2026-12-07T09:44:08Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -74,9 +79,7 @@
   },
   "pending_rise": {
     "cheapest_any": 93584,
-    "combo_nonstop": 94844,
-    "ret_any_fit": 51480,
-    "ret_nonstop_fit": 51480
+    "combo_nonstop": 94844
   },
-  "runs": 1114
+  "runs": 1115
 }
