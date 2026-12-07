@@ -1107,3 +1107,4 @@ ts,src,status,options,failed
 2026-12-07T09:50:28Z,retry,partial,18,out-0328-0s out-0328-1s rt-0328-0403-0s rt-0329-0403-0s
 2026-12-07T10:01:15Z,cron-job,partial,21,out-0328-0s out-0328-1s rt-0328-0403-0s
 2026-12-07T10:06:16Z,retry,partial,15,out-0328-0s out-0328-1s ret-0403-0s rt-0328-0403-0s rt-0329-0403-0s
+2026-12-07T10:31:04Z,cron-job,partial,9,out-0328-0s out-0328-1s ret-0403-0s ret-0403-1s rt-0328-0403-0s rt-0329-0403-0s
