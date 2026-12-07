@@ -7586,3 +7586,6 @@ ts,query,kind,price,airlines,stops,dep,arr,duration_min,nonstop,fits,ideal,bag
 2026-12-07T06:01:23Z,rt-0329-0403-0s,rt,82306,IndiGo,0,2027-03-29T07:55,2027-03-29T18:10,465,True,True,False,likely
 2026-12-07T06:01:23Z,rt-0329-0403-0s,rt,93220,Air India,0,2027-03-29T03:15,2027-03-29T13:50,485,True,True,False,yes
 2026-12-07T06:01:23Z,rt-0329-0403-0s,rt,93220,Air India,0,2027-03-29T20:45,2027-03-30T07:20,485,True,False,False,yes
+2026-12-07T06:31:00Z,out-0328-1s,out,60140,Malaysia Airlines,1,2027-03-28T13:15,2027-03-29T12:05,1220,False,True,False,yes
+2026-12-07T06:31:00Z,out-0328-1s,out,61138,Malaysia Airlines,1,2027-03-28T23:00,2027-03-29T15:30,840,False,True,False,yes
+2026-12-07T06:31:00Z,out-0328-1s,out,68236,Malaysia Airlines,1,2027-03-28T23:00,2027-03-29T12:05,635,False,True,False,yes
