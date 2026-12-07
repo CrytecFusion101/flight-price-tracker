@@ -10026,3 +10026,12 @@ ts,key,price,desc,src,note
 2026-12-07T09:50:28Z,ret_nonstop_fit,51480,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
 2026-12-07T09:50:28Z,ret_any_fit,51480,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
 2026-12-07T09:50:28Z,cheapest_any,,,retry,no price (search failed)
+2026-12-07T10:01:15Z,best_trip,,,cron-job,no price (search failed)
+2026-12-07T10:01:15Z,rt_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-07T10:01:15Z,combo_nonstop,,,cron-job,no price (search failed)
+2026-12-07T10:01:15Z,out_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-07T10:01:15Z,out_ideal,,,cron-job,no price (search failed)
+2026-12-07T10:01:15Z,out_any_fit,,,cron-job,no price (search failed)
+2026-12-07T10:01:15Z,ret_nonstop_fit,51480,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,
+2026-12-07T10:01:15Z,ret_any_fit,51480,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,
+2026-12-07T10:01:15Z,cheapest_any,,,cron-job,no price (search failed)
