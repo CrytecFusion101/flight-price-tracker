@@ -10134,3 +10134,12 @@ ts,key,price,desc,src,note
 2026-12-07T13:01:18Z,ret_nonstop_fit,,,cron-job,no price (search failed)
 2026-12-07T13:01:18Z,ret_any_fit,,,cron-job,no price (search failed)
 2026-12-07T13:01:18Z,cheapest_any,,,cron-job,no price (search failed)
+2026-12-07T13:07:49Z,best_trip,,,retry,no price (search failed)
+2026-12-07T13:07:49Z,rt_nonstop_fit,,,retry,no price (search failed)
+2026-12-07T13:07:49Z,combo_nonstop,,,retry,no price (search failed)
+2026-12-07T13:07:49Z,out_nonstop_fit,,,retry,no price (search failed)
+2026-12-07T13:07:49Z,out_ideal,,,retry,no price (search failed)
+2026-12-07T13:07:49Z,out_any_fit,,,retry,no price (search failed)
+2026-12-07T13:07:49Z,ret_nonstop_fit,51457,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
+2026-12-07T13:07:49Z,ret_any_fit,51457,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
+2026-12-07T13:07:49Z,cheapest_any,,,retry,no price (search failed)
