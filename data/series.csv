@@ -9855,3 +9855,12 @@ ts,key,price,desc,src,note
 2026-12-07T03:01:17Z,ret_nonstop_fit,51541,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,
 2026-12-07T03:01:17Z,ret_any_fit,51541,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,
 2026-12-07T03:01:17Z,cheapest_any,,,cron-job,no price (search failed)
+2026-12-07T03:07:16Z,best_trip,87040,"Round trip, OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) (return = Google's cheapest pairing)",retry,
+2026-12-07T03:07:16Z,rt_nonstop_fit,87040,"Round trip, OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) (return = Google's cheapest pairing)",retry,
+2026-12-07T03:07:16Z,combo_nonstop,97411,OUT Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes) | RET Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
+2026-12-07T03:07:16Z,out_nonstop_fit,45870,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),retry,
+2026-12-07T03:07:16Z,out_ideal,45870,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),retry,
+2026-12-07T03:07:16Z,out_any_fit,45870,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),retry,
+2026-12-07T03:07:16Z,ret_nonstop_fit,51541,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
+2026-12-07T03:07:16Z,ret_any_fit,51541,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
+2026-12-07T03:07:16Z,cheapest_any,96405,OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET Air India non-stop 03 Apr 08:40->03 Apr 14:15 (bag: yes),retry,
