@@ -7,8 +7,8 @@
     "out_any_fit": 42104,
     "out_ideal": 45832,
     "out_nonstop_fit": 42104,
-    "ret_any_fit": 51294,
-    "ret_nonstop_fit": 51294,
+    "ret_any_fit": 51355,
+    "ret_nonstop_fit": 51355,
     "rt_nonstop_fit": 82306
   },
   "last_detail": {
@@ -44,12 +44,12 @@
     },
     "ret_any_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 51294,
+      "price": 51355,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "ret_nonstop_fit": {
       "desc": "Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes)",
-      "price": 51294,
+      "price": 51355,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "rt_nonstop_fit": {
@@ -59,8 +59,10 @@
     }
   },
   "last_digest": "2026-12-08",
-  "last_errors": {},
-  "last_success": "2026-12-08T15:31:04Z",
+  "last_errors": {
+    "out-0329-1s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
+  },
+  "last_success": "2026-12-08T16:01:19Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -74,9 +76,7 @@
   },
   "pending_rise": {
     "cheapest_any": 93459,
-    "combo_nonstop": 93459,
-    "ret_any_fit": 51355,
-    "ret_nonstop_fit": 51355
+    "combo_nonstop": 93459
   },
-  "runs": 1194
+  "runs": 1195
 }
