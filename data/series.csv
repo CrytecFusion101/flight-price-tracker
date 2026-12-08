@@ -10701,3 +10701,12 @@ ts,key,price,desc,src,note
 2026-12-08T14:31:05Z,ret_nonstop_fit,51286,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,"higher price Rs 51,294 seen, awaiting confirmation"
 2026-12-08T14:31:05Z,ret_any_fit,51286,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,"higher price Rs 51,294 seen, awaiting confirmation"
 2026-12-08T14:31:05Z,cheapest_any,93390,OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET Air India non-stop 03 Apr 08:40->03 Apr 14:15 (bag: yes),cron-job,"higher price Rs 93,398 seen, awaiting confirmation"
+2026-12-08T14:35:06Z,best_trip,,,retry,no price (search failed)
+2026-12-08T14:35:06Z,rt_nonstop_fit,82306,"Round trip, OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) (return = Google's cheapest pairing)",retry,
+2026-12-08T14:35:06Z,combo_nonstop,,,retry,no price (search failed)
+2026-12-08T14:35:06Z,out_nonstop_fit,,,retry,no price (search failed)
+2026-12-08T14:35:06Z,out_ideal,,,retry,no price (search failed)
+2026-12-08T14:35:06Z,out_any_fit,,,retry,no price (search failed)
+2026-12-08T14:35:06Z,ret_nonstop_fit,51294,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
+2026-12-08T14:35:06Z,ret_any_fit,51294,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
+2026-12-08T14:35:06Z,cheapest_any,,,retry,no price (search failed)
