@@ -10899,3 +10899,12 @@ ts,key,price,desc,src,note
 2026-12-08T22:35:05Z,ret_nonstop_fit,51312,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
 2026-12-08T22:35:05Z,ret_any_fit,51312,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
 2026-12-08T22:35:05Z,cheapest_any,93416,OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET Air India non-stop 03 Apr 08:40->03 Apr 14:15 (bag: yes),retry,
+2026-12-08T23:01:15Z,best_trip,,,cron-job,no price (search failed)
+2026-12-08T23:01:15Z,rt_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-08T23:01:15Z,combo_nonstop,,,cron-job,no price (search failed)
+2026-12-08T23:01:15Z,out_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-08T23:01:15Z,out_ideal,,,cron-job,no price (search failed)
+2026-12-08T23:01:15Z,out_any_fit,,,cron-job,no price (search failed)
+2026-12-08T23:01:15Z,ret_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-08T23:01:15Z,ret_any_fit,,,cron-job,no price (search failed)
+2026-12-08T23:01:15Z,cheapest_any,,,cron-job,no price (search failed)
