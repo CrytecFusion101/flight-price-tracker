@@ -11151,3 +11151,12 @@ ts,key,price,desc,src,note
 2026-12-09T08:31:06Z,ret_nonstop_fit,,,cron-job,no price (search failed)
 2026-12-09T08:31:06Z,ret_any_fit,,,cron-job,no price (search failed)
 2026-12-09T08:31:06Z,cheapest_any,,,cron-job,no price (search failed)
+2026-12-09T08:36:22Z,best_trip,,,retry,no price (search failed)
+2026-12-09T08:36:22Z,rt_nonstop_fit,,,retry,no price (search failed)
+2026-12-09T08:36:22Z,combo_nonstop,,,retry,no price (search failed)
+2026-12-09T08:36:22Z,out_nonstop_fit,,,retry,no price (search failed)
+2026-12-09T08:36:22Z,out_ideal,,,retry,no price (search failed)
+2026-12-09T08:36:22Z,out_any_fit,,,retry,no price (search failed)
+2026-12-09T08:36:22Z,ret_nonstop_fit,51161,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,"higher price Rs 51,205 seen, awaiting confirmation"
+2026-12-09T08:36:22Z,ret_any_fit,51161,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,"higher price Rs 51,205 seen, awaiting confirmation"
+2026-12-09T08:36:22Z,cheapest_any,,,retry,no price (search failed)
