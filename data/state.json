@@ -60,9 +60,9 @@
   },
   "last_digest": "2026-12-08",
   "last_errors": {
-    "out-0328-1s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
+    "out-0329-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
   },
-  "last_success": "2026-12-09T02:01:16Z",
+  "last_success": "2026-12-09T02:04:46Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -78,5 +78,5 @@
     "cheapest_any": 93394,
     "combo_nonstop": 93394
   },
-  "runs": 1223
+  "runs": 1224
 }
