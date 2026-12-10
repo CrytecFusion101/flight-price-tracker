@@ -59,8 +59,10 @@
     }
   },
   "last_digest": "2026-12-10",
-  "last_errors": {},
-  "last_success": "2026-12-10T14:31:03Z",
+  "last_errors": {
+    "out-0328-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
+  },
+  "last_success": "2026-12-10T15:01:20Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -73,5 +75,5 @@
     "rt_nonstop_fit": 82306
   },
   "pending_rise": {},
-  "runs": 1319
+  "runs": 1320
 }
