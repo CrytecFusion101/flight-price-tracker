@@ -1271,3 +1271,4 @@ ts,src,status,options,failed
 2026-12-09T23:31:00Z,cron-job,ok,34,
 2026-12-10T00:01:19Z,cron-job,ok,34,
 2026-12-10T00:31:07Z,cron-job,ok,34,
+2026-12-10T01:01:15Z,cron-job,partial,31,ret-0403-0s
