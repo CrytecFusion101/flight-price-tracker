@@ -12087,3 +12087,12 @@ ts,key,price,desc,src,note
 2026-12-11T02:01:14Z,ret_nonstop_fit,,,cron-job,no price (search failed)
 2026-12-11T02:01:14Z,ret_any_fit,,,cron-job,no price (search failed)
 2026-12-11T02:01:14Z,cheapest_any,,,cron-job,no price (search failed)
+2026-12-11T02:06:39Z,best_trip,,,retry,no price (search failed)
+2026-12-11T02:06:39Z,rt_nonstop_fit,,,retry,no price (search failed)
+2026-12-11T02:06:39Z,combo_nonstop,,,retry,no price (search failed)
+2026-12-11T02:06:39Z,out_nonstop_fit,,,retry,no price (search failed)
+2026-12-11T02:06:39Z,out_ideal,,,retry,no price (search failed)
+2026-12-11T02:06:39Z,out_any_fit,,,retry,no price (search failed)
+2026-12-11T02:06:39Z,ret_nonstop_fit,52389,IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely),retry,
+2026-12-11T02:06:39Z,ret_any_fit,52389,IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely),retry,
+2026-12-11T02:06:39Z,cheapest_any,,,retry,no price (search failed)
