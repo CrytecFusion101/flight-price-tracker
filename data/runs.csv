@@ -1394,3 +1394,4 @@ ts,src,status,options,failed
 2026-12-12T01:01:13Z,cron-job,ok,34,
 2026-12-12T01:30:57Z,cron-job,partial,31,ret-0403-0s
 2026-12-12T01:35:21Z,retry,partial,28,out-0329-0s ret-0403-0s
+2026-12-12T02:01:12Z,cron-job,partial,25,ret-0403-1s rt-0329-0403-0s
