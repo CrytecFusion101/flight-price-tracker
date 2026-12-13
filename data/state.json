@@ -2,7 +2,7 @@
   "fail_count": 0,
   "last": {
     "best_trip": 83566,
-    "cheapest_any": 94517,
+    "cheapest_any": 95479,
     "combo_nonstop": 95479,
     "out_any_fit": 43364,
     "out_ideal": 50752,
@@ -18,8 +18,8 @@
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjkoAGoFEgNERUxyBRIDRFBTGhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEB&hl=en&curr=INR"
     },
     "cheapest_any": {
-      "desc": "OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET Air India non-stop 03 Apr 08:40->03 Apr 14:15 (bag: yes)",
-      "price": 94517,
+      "desc": "OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
+      "price": 95479,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "combo_nonstop": {
@@ -59,10 +59,8 @@
     }
   },
   "last_digest": "2026-12-13",
-  "last_errors": {
-    "out-0328-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
-  },
-  "last_success": "2026-12-13T15:01:13Z",
+  "last_errors": {},
+  "last_success": "2026-12-13T15:06:30Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -74,8 +72,6 @@
     "ret_nonstop_fit": 48771,
     "rt_nonstop_fit": 82306
   },
-  "pending_rise": {
-    "cheapest_any": 95479
-  },
-  "runs": 1507
+  "pending_rise": {},
+  "runs": 1508
 }
