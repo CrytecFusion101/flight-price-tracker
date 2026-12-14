@@ -2,13 +2,13 @@
   "fail_count": 0,
   "last": {
     "best_trip": 87040,
-    "cheapest_any": 98732,
-    "combo_nonstop": 98732,
+    "cheapest_any": 98795,
+    "combo_nonstop": 98795,
     "out_any_fit": 46838,
     "out_ideal": 50752,
     "out_nonstop_fit": 46838,
-    "ret_any_fit": 51894,
-    "ret_nonstop_fit": 51894,
+    "ret_any_fit": 51957,
+    "ret_nonstop_fit": 51957,
     "rt_nonstop_fit": 87040
   },
   "last_detail": {
@@ -19,12 +19,12 @@
     },
     "cheapest_any": {
       "desc": "OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 98732,
+      "price": 98795,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "combo_nonstop": {
       "desc": "OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) | RET IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 98732,
+      "price": 98795,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjkoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_any_fit": {
@@ -44,12 +44,12 @@
     },
     "ret_any_fit": {
       "desc": "IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 51894,
+      "price": 51957,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "ret_nonstop_fit": {
       "desc": "IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 51894,
+      "price": 51957,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "rt_nonstop_fit": {
@@ -59,8 +59,10 @@
     }
   },
   "last_digest": "2026-12-14",
-  "last_errors": {},
-  "last_success": "2026-12-14T08:30:58Z",
+  "last_errors": {
+    "rt-0329-0403-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
+  },
+  "last_success": "2026-12-14T09:01:25Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -72,11 +74,6 @@
     "ret_nonstop_fit": 48771,
     "rt_nonstop_fit": 82306
   },
-  "pending_rise": {
-    "cheapest_any": 98795,
-    "combo_nonstop": 98795,
-    "ret_any_fit": 51957,
-    "ret_nonstop_fit": 51957
-  },
-  "runs": 1556
+  "pending_rise": {},
+  "runs": 1557
 }
