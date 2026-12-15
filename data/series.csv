@@ -14760,3 +14760,12 @@ ts,key,price,desc,src,note
 2026-12-15T17:30:41Z,ret_nonstop_fit,51864,IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely),cron-job,"higher price Rs 51,883 seen, awaiting confirmation"
 2026-12-15T17:30:41Z,ret_any_fit,51864,IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely),cron-job,"higher price Rs 51,883 seen, awaiting confirmation"
 2026-12-15T17:30:41Z,cheapest_any,98702,OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely),cron-job,"higher price Rs 98,721 seen, awaiting confirmation"
+2026-12-15T18:00:54Z,best_trip,,,cron-job,no price (search failed)
+2026-12-15T18:00:54Z,rt_nonstop_fit,87040,"Round trip, OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) (return = Google's cheapest pairing)",cron-job,
+2026-12-15T18:00:54Z,combo_nonstop,,,cron-job,no price (search failed)
+2026-12-15T18:00:54Z,out_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-15T18:00:54Z,out_ideal,,,cron-job,no price (search failed)
+2026-12-15T18:00:54Z,out_any_fit,,,cron-job,no price (search failed)
+2026-12-15T18:00:54Z,ret_nonstop_fit,51883,IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely),cron-job,
+2026-12-15T18:00:54Z,ret_any_fit,51883,IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely),cron-job,
+2026-12-15T18:00:54Z,cheapest_any,,,cron-job,no price (search failed)
