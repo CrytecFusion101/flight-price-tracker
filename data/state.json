@@ -2,13 +2,13 @@
   "fail_count": 0,
   "last": {
     "best_trip": 87040,
-    "cheapest_any": 98780,
-    "combo_nonstop": 98780,
+    "cheapest_any": 98758,
+    "combo_nonstop": 98758,
     "out_any_fit": 46838,
     "out_ideal": 50666,
     "out_nonstop_fit": 46838,
-    "ret_any_fit": 51942,
-    "ret_nonstop_fit": 51942,
+    "ret_any_fit": 51920,
+    "ret_nonstop_fit": 51920,
     "rt_nonstop_fit": 87040
   },
   "last_detail": {
@@ -19,12 +19,12 @@
     },
     "cheapest_any": {
       "desc": "OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 98780,
+      "price": 98758,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "combo_nonstop": {
       "desc": "OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) | RET IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 98780,
+      "price": 98758,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjkoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_any_fit": {
@@ -44,12 +44,12 @@
     },
     "ret_any_fit": {
       "desc": "IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 51942,
+      "price": 51920,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "ret_nonstop_fit": {
       "desc": "IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 51942,
+      "price": 51920,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "rt_nonstop_fit": {
@@ -59,11 +59,8 @@
     }
   },
   "last_digest": "2026-12-15",
-  "last_errors": {
-    "out-0328-1s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
-    "rt-0328-0403-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
-  },
-  "last_success": "2026-12-15T07:06:43Z",
+  "last_errors": {},
+  "last_success": "2026-12-15T07:31:00Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -76,5 +73,5 @@
     "rt_nonstop_fit": 82306
   },
   "pending_rise": {},
-  "runs": 1616
+  "runs": 1617
 }
