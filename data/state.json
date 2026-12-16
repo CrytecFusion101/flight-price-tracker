@@ -60,10 +60,11 @@
   },
   "last_digest": "2026-12-16",
   "last_errors": {
-    "out-0328-1s": "BlockedPage: no results payload (title='Verifying...' len=84100)",
-    "ret-0403-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
+    "out-0329-0s": "BlockedPage: no results payload (title='Verifying...' len=84277)",
+    "ret-0403-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
+    "rt-0329-0403-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
   },
-  "last_success": "2026-12-16T10:00:54Z",
+  "last_success": "2026-12-16T10:07:08Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -76,5 +77,5 @@
     "rt_nonstop_fit": 82306
   },
   "pending_rise": {},
-  "runs": 1686
+  "runs": 1687
 }
