@@ -15237,3 +15237,12 @@ ts,key,price,desc,src,note
 2026-12-16T12:49:56Z,ret_nonstop_fit,,,github-schedule,no price (search failed)
 2026-12-16T12:49:56Z,ret_any_fit,,,github-schedule,no price (search failed)
 2026-12-16T12:49:56Z,cheapest_any,,,github-schedule,no price (search failed)
+2026-12-16T12:54:52Z,best_trip,,,retry,no price (search failed)
+2026-12-16T12:54:52Z,rt_nonstop_fit,90810,"Round trip, OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) (return = Google's cheapest pairing)",retry,
+2026-12-16T12:54:52Z,combo_nonstop,,,retry,no price (search failed)
+2026-12-16T12:54:52Z,out_nonstop_fit,,,retry,no price (search failed)
+2026-12-16T12:54:52Z,out_ideal,,,retry,no price (search failed)
+2026-12-16T12:54:52Z,out_any_fit,,,retry,no price (search failed)
+2026-12-16T12:54:52Z,ret_nonstop_fit,,,retry,no price (search failed)
+2026-12-16T12:54:52Z,ret_any_fit,,,retry,no price (search failed)
+2026-12-16T12:54:52Z,cheapest_any,,,retry,no price (search failed)
