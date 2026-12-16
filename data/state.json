@@ -2,13 +2,13 @@
   "fail_count": 0,
   "last": {
     "best_trip": 87040,
-    "cheapest_any": 98696,
-    "combo_nonstop": 98696,
+    "cheapest_any": 98640,
+    "combo_nonstop": 98640,
     "out_any_fit": 46838,
     "out_ideal": 50638,
     "out_nonstop_fit": 46838,
-    "ret_any_fit": 51858,
-    "ret_nonstop_fit": 51858,
+    "ret_any_fit": 51802,
+    "ret_nonstop_fit": 51802,
     "rt_nonstop_fit": 87040
   },
   "last_detail": {
@@ -19,12 +19,12 @@
     },
     "cheapest_any": {
       "desc": "OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 98696,
+      "price": 98640,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjgoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "combo_nonstop": {
       "desc": "OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) | RET IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 98696,
+      "price": 98640,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDMtMjkoAGoFEgNERUxyBRIDRFBTQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "out_any_fit": {
@@ -44,12 +44,12 @@
     },
     "ret_any_fit": {
       "desc": "IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 51858,
+      "price": 51802,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "ret_nonstop_fit": {
       "desc": "IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely)",
-      "price": 51858,
+      "price": 51802,
       "url": "https://www.google.com/travel/flights/search?tfs=GhwSCjIwMjctMDQtMDMoAGoFEgNEUFNyBRIDREVMQgIBAUgBmAEC&hl=en&curr=INR"
     },
     "rt_nonstop_fit": {
@@ -60,7 +60,7 @@
   },
   "last_digest": "2026-12-16",
   "last_errors": {},
-  "last_success": "2026-12-16T06:00:51Z",
+  "last_success": "2026-12-16T06:30:41Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -73,5 +73,5 @@
     "rt_nonstop_fit": 82306
   },
   "pending_rise": {},
-  "runs": 1675
+  "runs": 1676
 }
