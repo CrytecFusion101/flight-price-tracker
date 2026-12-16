@@ -15138,3 +15138,12 @@ ts,key,price,desc,src,note
 2026-12-16T09:30:48Z,ret_nonstop_fit,55575,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),cron-job,"higher price Rs 55,628 seen, awaiting confirmation"
 2026-12-16T09:30:48Z,ret_any_fit,54362,IndiGo 1 stop 03 Apr 18:00->04 Apr 05:10 (bag: likely),cron-job,"higher price Rs 54,414 seen, awaiting confirmation"
 2026-12-16T09:30:48Z,cheapest_any,100797,OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET Scoot + Singapore Airlines 1 stop 03 Apr 11:25->03 Apr 20:05 (bag: no),cron-job,"higher price Rs 100,848 seen, awaiting confirmation"
+2026-12-16T09:34:47Z,best_trip,90810,"Round trip, OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) (return = Google's cheapest pairing)",retry,
+2026-12-16T09:34:47Z,rt_nonstop_fit,90810,"Round trip, OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) (return = Google's cheapest pairing)",retry,
+2026-12-16T09:34:47Z,combo_nonstop,102466,OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) | RET Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
+2026-12-16T09:34:47Z,out_nonstop_fit,46838,IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely),retry,
+2026-12-16T09:34:47Z,out_ideal,50638,Air India non-stop 28 Mar 20:45->29 Mar 07:20 (bag: yes),retry,
+2026-12-16T09:34:47Z,out_any_fit,46838,IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely),retry,
+2026-12-16T09:34:47Z,ret_nonstop_fit,55628,Air India non-stop 03 Apr 15:10->03 Apr 20:45 (bag: yes),retry,
+2026-12-16T09:34:47Z,ret_any_fit,54414,IndiGo 1 stop 03 Apr 18:00->04 Apr 05:10 (bag: likely),retry,
+2026-12-16T09:34:47Z,cheapest_any,100848,OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET Scoot + Singapore Airlines 1 stop 03 Apr 11:25->03 Apr 20:05 (bag: no),retry,
