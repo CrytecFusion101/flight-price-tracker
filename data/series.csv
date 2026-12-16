@@ -14967,3 +14967,12 @@ ts,key,price,desc,src,note
 2026-12-16T01:32:58Z,ret_nonstop_fit,51843,IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely),retry,
 2026-12-16T01:32:58Z,ret_any_fit,51843,IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely),retry,
 2026-12-16T01:32:58Z,cheapest_any,98681,OUT IndiGo non-stop 28 Mar 07:55->28 Mar 18:10 (bag: likely) | RET IndiGo non-stop 03 Apr 19:10->04 Apr 00:35 (bag: likely),retry,
+2026-12-16T02:00:53Z,best_trip,,,cron-job,no price (search failed)
+2026-12-16T02:00:53Z,rt_nonstop_fit,87040,"Round trip, OUT IndiGo non-stop 29 Mar 07:55->29 Mar 18:10 (bag: likely) (return = Google's cheapest pairing)",cron-job,
+2026-12-16T02:00:53Z,combo_nonstop,,,cron-job,no price (search failed)
+2026-12-16T02:00:53Z,out_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-16T02:00:53Z,out_ideal,,,cron-job,no price (search failed)
+2026-12-16T02:00:53Z,out_any_fit,,,cron-job,no price (search failed)
+2026-12-16T02:00:53Z,ret_nonstop_fit,,,cron-job,no price (search failed)
+2026-12-16T02:00:53Z,ret_any_fit,,,cron-job,no price (search failed)
+2026-12-16T02:00:53Z,cheapest_any,,,cron-job,no price (search failed)
