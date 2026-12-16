@@ -60,14 +60,13 @@
   },
   "last_digest": "2026-12-16",
   "last_errors": {
-    "out-0328-1s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error",
+    "out-0328-0s": "EmptyResult: google error payload: IndexError: list index out of range",
+    "out-0328-1s": "BlockedPage: no results payload (title='Google Flights' len=1460480)",
     "out-0329-0s": "EmptyResult: google error payload: IndexError: list index out of range",
-    "ret-0403-0s": "BlockedPage: no results payload (title='Google Flights' len=1461239)",
-    "ret-0403-1s": "BlockedPage: no results payload (title='Google Flights' len=1459783)",
-    "rt-0328-0403-0s": "BlockedPage: no results payload (title='Google Flights' len=1462119)",
-    "rt-0329-0403-0s": "BlockedPage: no results payload (title='Google Flights' len=1462261)"
+    "out-0329-1s": "BlockedPage: no results payload (title='Verifying...' len=85417)",
+    "ret-0403-0s": "BlockedPage: no results payload (title='Google Flights' len=1461983)"
   },
-  "last_success": "2026-12-16T13:30:46Z",
+  "last_success": "2026-12-16T13:37:11Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -80,5 +79,5 @@
     "rt_nonstop_fit": 82306
   },
   "pending_rise": {},
-  "runs": 1698
+  "runs": 1699
 }
