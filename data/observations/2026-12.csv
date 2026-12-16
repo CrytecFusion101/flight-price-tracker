@@ -20626,3 +20626,6 @@ ts,query,kind,price,airlines,stops,dep,arr,duration_min,nonstop,fits,ideal,bag
 2026-12-16T19:07:35Z,ret-0403-1s,ret,54027,Scoot + Singapore Airlines,1,2027-04-03T11:25,2027-04-03T20:05,670,False,False,False,no
 2026-12-16T19:07:35Z,ret-0403-1s,ret,54027,Scoot + Singapore Airlines,1,2027-04-03T20:15,2027-04-04T05:40,715,False,True,True,no
 2026-12-16T19:07:35Z,ret-0403-1s,ret,55051,IndiGo,1,2027-04-03T11:20,2027-04-03T21:05,735,False,False,False,likely
+2026-12-16T20:30:40Z,ret-0403-1s,ret,54067,Scoot + Singapore Airlines,1,2027-04-03T11:25,2027-04-03T20:05,670,False,False,False,no
+2026-12-16T20:30:40Z,ret-0403-1s,ret,54067,Scoot + Singapore Airlines,1,2027-04-03T20:15,2027-04-04T05:40,715,False,True,True,no
+2026-12-16T20:30:40Z,ret-0403-1s,ret,55091,IndiGo,1,2027-04-03T11:20,2027-04-03T21:05,735,False,False,False,likely
