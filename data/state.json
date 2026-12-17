@@ -1,5 +1,5 @@
 {
-  "fail_count": 0,
+  "fail_count": 1,
   "last": {
     "best_trip": 90810,
     "cheapest_any": 100836,
@@ -61,12 +61,13 @@
   "last_digest": "2026-12-17",
   "last_errors": {
     "out-0328-0s": "EmptyResult: google error payload: IndexError: list index out of range",
-    "out-0328-1s": "EmptyResult: google error payload: IndexError: list index out of range",
-    "out-0329-0s": "BlockedPage: no results payload (title='Google Flights' len=1459769)",
-    "out-0329-1s": "EmptyResult: google error payload: IndexError: list index out of range",
-    "ret-0403-0s": "EmptyResult: google error payload: IndexError: list index out of range",
-    "ret-0403-1s": "EmptyResult: google error payload: IndexError: list index out of range",
-    "rt-0328-0403-0s": "BlockedPage: no results payload (title='Verifying...' len=84282)"
+    "out-0328-1s": "BlockedPage: no results payload (title='Google Flights' len=1461176)",
+    "out-0329-0s": "EmptyResult: google error payload: IndexError: list index out of range",
+    "out-0329-1s": "BlockedPage: no results payload (title='Google Flights' len=1461317)",
+    "ret-0403-0s": "BlockedPage: no results payload (title='Verifying...' len=84292)",
+    "ret-0403-1s": "BlockedPage: no results payload (title='Google Flights' len=1472601)",
+    "rt-0328-0403-0s": "EmptyResult: google error payload: IndexError: list index out of range",
+    "rt-0329-0403-0s": "EmptyResult: google error payload: IndexError: list index out of range"
   },
   "last_success": "2026-12-17T05:37:45Z",
   "lows": {
@@ -81,5 +82,5 @@
     "rt_nonstop_fit": 82306
   },
   "pending_rise": {},
-  "runs": 1765
+  "runs": 1766
 }
