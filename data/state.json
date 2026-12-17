@@ -1,5 +1,5 @@
 {
-  "fail_count": 1,
+  "fail_count": 0,
   "last": {
     "best_trip": 90810,
     "cheapest_any": 100836,
@@ -60,16 +60,15 @@
   },
   "last_digest": "2026-12-16",
   "last_errors": {
-    "out-0328-0s": "EmptyResult: google error payload: IndexError: list index out of range",
-    "out-0328-1s": "BlockedPage: no results payload (title='Verifying...' len=84824)",
+    "out-0328-0s": "BlockedPage: no results payload (title='Verifying...' len=84151)",
+    "out-0328-1s": "EmptyResult: google error payload: IndexError: list index out of range",
     "out-0329-0s": "EmptyResult: google error payload: IndexError: list index out of range",
     "out-0329-1s": "EmptyResult: google error payload: IndexError: list index out of range",
-    "ret-0403-0s": "EmptyResult: google error payload: IndexError: list index out of range",
-    "ret-0403-1s": "BlockedPage: no results payload (title='Verifying...' len=84489)",
-    "rt-0328-0403-0s": "BlockedPage: no results payload (title='Verifying...' len=84380)",
-    "rt-0329-0403-0s": "EmptyResult: google error payload: IndexError: list index out of range"
+    "ret-0403-1s": "BlockedPage: no results payload (title='Verifying...' len=83764)",
+    "rt-0328-0403-0s": "EmptyResult: google error payload: IndexError: list index out of range",
+    "rt-0329-0403-0s": "EmptyResult: google error payload: FlightsNotFound: no flights found; received error"
   },
-  "last_success": "2026-12-17T01:37:40Z",
+  "last_success": "2026-12-17T02:08:25Z",
   "lows": {
     "best_trip": 82306,
     "cheapest_any": 92001,
@@ -82,5 +81,5 @@
     "rt_nonstop_fit": 82306
   },
   "pending_rise": {},
-  "runs": 1748
+  "runs": 1749
 }
